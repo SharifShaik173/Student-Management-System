@@ -1,0 +1,30 @@
+{
+    "s101": {
+        "name": "sam",
+        "marks": 90
+    },
+    "s102": {
+        "name": "ram",
+        "marks": 80
+    },
+    "s103": {
+        "name": "raju",
+        "marks": 94
+    },
+    "s104": {
+        "name": "sai",
+        "marks": 92
+    },
+    "s105": {
+        "name": "rakesh",
+        "marks": 95
+    },
+    "s106": {
+        "name": "sai",
+        "marks": 78
+    },
+    "s107": {
+        "name": "hari",
+        "marks": 80
+    }
+}
