@@ -1,4 +1,4 @@
-# Student Management System
+## Student Management System
  
 A simple command-line Student Management System built with Python. It lets you add, search, update, delete, and display student records, with data persisted to a local JSON file so nothing is lost between runs.
  
